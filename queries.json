@@ -1,0 +1,130 @@
+[
+  {
+    "id": "q01",
+    "text": "Find running shoes under three thousand rupees, size eight.",
+    "product": "running shoes",
+    "budget": 3000,
+    "spoken_budget": "three thousand",
+    "size": "8",
+    "spoken_size": "eight"
+  },
+  {
+    "id": "q02",
+    "text": "Show me denim jacket under twenty five hundred rupees, size medium.",
+    "product": "denim jacket",
+    "budget": 2500,
+    "spoken_budget": "twenty five hundred",
+    "size": "M",
+    "spoken_size": "medium"
+  },
+  {
+    "id": "q03",
+    "text": "I'm looking for school backpack under fifteen hundred rupees.",
+    "product": "school backpack",
+    "budget": 1500,
+    "spoken_budget": "fifteen hundred"
+  },
+  {
+    "id": "q04",
+    "text": "Can you find phone charger under eight hundred rupees.",
+    "product": "phone charger",
+    "budget": 800,
+    "spoken_budget": "eight hundred"
+  },
+  {
+    "id": "q05",
+    "text": "Find hiking boots under four thousand rupees, size nine.",
+    "product": "hiking boots",
+    "budget": 4000,
+    "spoken_budget": "four thousand",
+    "size": "9",
+    "spoken_size": "nine"
+  },
+  {
+    "id": "q06",
+    "text": "Show me cotton shirt under twelve hundred rupees, size large.",
+    "product": "cotton shirt",
+    "budget": 1200,
+    "spoken_budget": "twelve hundred",
+    "size": "L",
+    "spoken_size": "large"
+  },
+  {
+    "id": "q07",
+    "text": "I'm looking for office chair under six thousand rupees.",
+    "product": "office chair",
+    "budget": 6000,
+    "spoken_budget": "six thousand"
+  },
+  {
+    "id": "q08",
+    "text": "Can you find water bottle under five hundred rupees.",
+    "product": "water bottle",
+    "budget": 500,
+    "spoken_budget": "five hundred"
+  },
+  {
+    "id": "q09",
+    "text": "Find cricket shoes under two thousand rupees, size seven.",
+    "product": "cricket shoes",
+    "budget": 2000,
+    "spoken_budget": "two thousand",
+    "size": "7",
+    "spoken_size": "seven"
+  },
+  {
+    "id": "q10",
+    "text": "Show me rain jacket under eighteen hundred rupees, size small.",
+    "product": "rain jacket",
+    "budget": 1800,
+    "spoken_budget": "eighteen hundred",
+    "size": "S",
+    "spoken_size": "small"
+  },
+  {
+    "id": "q11",
+    "text": "I'm looking for wireless mouse under nine hundred rupees.",
+    "product": "wireless mouse",
+    "budget": 900,
+    "spoken_budget": "nine hundred"
+  },
+  {
+    "id": "q12",
+    "text": "Can you find yoga mat under eleven hundred rupees.",
+    "product": "yoga mat",
+    "budget": 1100,
+    "spoken_budget": "eleven hundred"
+  },
+  {
+    "id": "q13",
+    "text": "Find formal shoes under three thousand five hundred rupees, size ten.",
+    "product": "formal shoes",
+    "budget": 3500,
+    "spoken_budget": "three thousand five hundred",
+    "size": "10",
+    "spoken_size": "ten"
+  },
+  {
+    "id": "q14",
+    "text": "Show me linen shirt under twenty two hundred rupees, size extra large.",
+    "product": "linen shirt",
+    "budget": 2200,
+    "spoken_budget": "twenty two hundred",
+    "size": "XL",
+    "spoken_size": "extra large"
+  },
+  {
+    "id": "q15",
+    "text": "I'm looking for rice cooker under two thousand eight hundred rupees.",
+    "product": "rice cooker",
+    "budget": 2800,
+    "spoken_budget": "two thousand eight hundred"
+  },
+  {
+    "id": "q16",
+    "text": "Can you find desk lamp under seven hundred rupees.",
+    "product": "desk lamp",
+    "budget": 700,
+    "spoken_budget": "seven hundred"
+  }
+]

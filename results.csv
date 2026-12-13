@@ -1,0 +1,65 @@
+speaker,query,condition,reference,transcript,product,budget,size,all_constraints
+hazel,q01,clean,"Find running shoes under three thousand rupees, size eight.",Find running shoes under 3000 Rs. size 8.,True,True,True,True
+hazel,q01,noisy,"Find running shoes under three thousand rupees, size eight.","5 running shoes on the 3,000 or 2 Friday.",True,False,False,False
+hazel,q02,clean,"Show me denim jacket under twenty five hundred rupees, size medium.","Show me denim jacket under 2500 Rs, size medium.",True,True,True,True
+hazel,q02,noisy,"Show me denim jacket under twenty five hundred rupees, size medium.",Show me daily jackets on the 25 hundred,False,False,False,False
+hazel,q03,clean,I'm looking for school backpack under fifteen hundred rupees.,I'm looking for school backpack under 1500 Rs.,True,True,,True
+hazel,q03,noisy,I'm looking for school backpack under fifteen hundred rupees.,I'm looking for a few backpacks on the 1500,False,False,,False
+hazel,q04,clean,Can you find phone charger under eight hundred rupees.,Can you find phone charger under 800 Rs?,True,True,,True
+hazel,q04,noisy,Can you find phone charger under eight hundred rupees.,Can you find food charger under 800p?,False,False,,False
+hazel,q05,clean,"Find hiking boots under four thousand rupees, size nine.",Find hiking boots under 4000 Rs. size 9.,True,True,True,True
+hazel,q05,noisy,"Find hiking boots under four thousand rupees, size nine.","I think this is under 4,000 degrees, size 9.",False,True,True,False
+hazel,q06,clean,"Show me cotton shirt under twelve hundred rupees, size large.","Show me cotton shirt under 1200 Rs, size large.",True,True,True,True
+hazel,q06,noisy,"Show me cotton shirt under twelve hundred rupees, size large.",Showing coffee shirt under 1250 size large.,False,False,True,False
+hazel,q07,clean,I'm looking for office chair under six thousand rupees.,I'm looking for office chair under 6000 Rs.,True,True,,True
+hazel,q07,noisy,I'm looking for office chair under six thousand rupees.,"I'm looking for a fifth chair under 6,000 seats.",False,True,,False
+hazel,q08,clean,Can you find water bottle under five hundred rupees.,Can you find water bottle under 500 Rs?,True,True,,True
+hazel,q08,noisy,Can you find water bottle under five hundred rupees.,can't you find real to bottle under 500 feet?,False,True,,False
+hazel,q09,clean,"Find cricket shoes under two thousand rupees, size seven.",Find Cricut shoes under 2000 Rs. Si 7.,False,True,False,False
+hazel,q09,noisy,"Find cricket shoes under two thousand rupees, size seven.","5 quiffic shoes under 2,000 shoes, size 7.",False,True,True,False
+hazel,q10,clean,"Show me rain jacket under eighteen hundred rupees, size small.",Show me rain jacket under 1800 Rs. size small,True,True,True,True
+hazel,q10,noisy,"Show me rain jacket under eighteen hundred rupees, size small.",show you range after 1800s side smooth.,False,False,False,False
+hazel,q11,clean,I'm looking for wireless mouse under nine hundred rupees.,I'm looking for wireless mouse under 900 Rs,True,True,,True
+hazel,q11,noisy,I'm looking for wireless mouse under nine hundred rupees.,i'm looking for wireless mouse under 952,True,False,,False
+hazel,q12,clean,Can you find yoga mat under eleven hundred rupees.,Can you find yoga mat under 1100 Rs?,True,True,,True
+hazel,q12,noisy,Can you find yoga mat under eleven hundred rupees.,Can't we find here the map under 1119?,False,False,,False
+hazel,q13,clean,"Find formal shoes under three thousand five hundred rupees, size ten.",Find formal shoes under 3500 Rs. size 10.,True,True,True,True
+hazel,q13,noisy,"Find formal shoes under three thousand five hundred rupees, size ten.","5 former shoes under 3,500 shoes, size 10.",False,True,True,False
+hazel,q14,clean,"Show me linen shirt under twenty two hundred rupees, size extra large.","Show me linen shirt under 2,200 Rs. size extra large",True,True,True,True
+hazel,q14,noisy,"Show me linen shirt under twenty two hundred rupees, size extra large.","Show me a link in search on the 2,",False,False,False,False
+hazel,q15,clean,I'm looking for rice cooker under two thousand eight hundred rupees.,I'm looking for rice cooker under 2800 Rs,True,True,,True
+hazel,q15,noisy,I'm looking for rice cooker under two thousand eight hundred rupees.,I'm looking for rice people under 2008 under 2015.,False,False,,False
+hazel,q16,clean,Can you find desk lamp under seven hundred rupees.,Can you find desk lamp under 700 Rs?,True,True,,True
+hazel,q16,noisy,Can you find desk lamp under seven hundred rupees.,Can you find this lamp under 7 100 degrees?,False,False,,False
+zira,q01,clean,"Find running shoes under three thousand rupees, size eight.","Find running shoes under 3000 rupees, size 8.",True,True,True,True
+zira,q01,noisy,"Find running shoes under three thousand rupees, size eight.","Find running shoes under 3,000 shoes. Side-8.",True,True,False,False
+zira,q02,clean,"Show me denim jacket under twenty five hundred rupees, size medium.","Show me denim jacket under 2,500 rupees. Size medium.",True,True,True,True
+zira,q02,noisy,"Show me denim jacket under twenty five hundred rupees, size medium.",Show me denim jacket under 2500 roofing. Size medium.,True,True,True,True
+zira,q03,clean,I'm looking for school backpack under fifteen hundred rupees.,I'm looking for school backpack under 1500 rupees.,True,True,,True
+zira,q03,noisy,I'm looking for school backpack under fifteen hundred rupees.,I'm looking for school backpack under 1500 rupees.,True,True,,True
+zira,q04,clean,Can you find phone charger under eight hundred rupees.,Can you find phone charger under 800 rupees?,True,True,,True
+zira,q04,noisy,Can you find phone charger under eight hundred rupees.,Can you find phone charger under 800 roofing?,True,True,,True
+zira,q05,clean,"Find hiking boots under four thousand rupees, size nine.","Find Hiking Boots under 4000 Rupees, size 9.",True,True,True,True
+zira,q05,noisy,"Find hiking boots under four thousand rupees, size nine.","Find hiking boots under 4,000 rupees. size 9",True,True,True,True
+zira,q06,clean,"Show me cotton shirt under twelve hundred rupees, size large.",Show me cotton shirt under 1200 rupees. Size large.,True,True,True,True
+zira,q06,noisy,"Show me cotton shirt under twelve hundred rupees, size large.",Show me cotton shirt under 1200 rupees. size large.,True,True,True,True
+zira,q07,clean,I'm looking for office chair under six thousand rupees.,I'm looking for office chair under 6000 rupees.,True,True,,True
+zira,q07,noisy,I'm looking for office chair under six thousand rupees.,"I'm looking for office chair under 6,000 rupees.",True,True,,True
+zira,q08,clean,Can you find water bottle under five hundred rupees.,Can you find water bottle under 500 rupees?,True,True,,True
+zira,q08,noisy,Can you find water bottle under five hundred rupees.,Can you find water bottle under 500 rupees?,True,True,,True
+zira,q09,clean,"Find cricket shoes under two thousand rupees, size seven.",Find cricket shoes under 2000 rupees. Sigh 7.,True,True,False,False
+zira,q09,noisy,"Find cricket shoes under two thousand rupees, size seven.","Find cricket shoes under 2,000 rupees. Sigh 7.",True,True,False,False
+zira,q10,clean,"Show me rain jacket under eighteen hundred rupees, size small.","Show me Rainjacket under 1800 Rupees, size small.",False,True,True,False
+zira,q10,noisy,"Show me rain jacket under eighteen hundred rupees, size small.",Show me rain jacket under 1800 roofies. Size small.,True,True,True,True
+zira,q11,clean,I'm looking for wireless mouse under nine hundred rupees.,I'm looking for wireless mouse under 900 rupees.,True,True,,True
+zira,q11,noisy,I'm looking for wireless mouse under nine hundred rupees.,I'm looking for wireless mouse under 900 roof heat.,True,True,,True
+zira,q12,clean,Can you find yoga mat under eleven hundred rupees.,Can you find yoga mat under 1100 rupees?,True,True,,True
+zira,q12,noisy,Can you find yoga mat under eleven hundred rupees.,Can you find yoga mat under 1100 rupees?,True,True,,True
+zira,q13,clean,"Find formal shoes under three thousand five hundred rupees, size ten.","Find formal shoes under 3,500 rupees. Size 10.",True,True,True,True
+zira,q13,noisy,"Find formal shoes under three thousand five hundred rupees, size ten.","Find formal shoes under 3,500 rupees. Size 10.",True,True,True,True
+zira,q14,clean,"Show me linen shirt under twenty two hundred rupees, size extra large.","Show me linen shirt under 2,200 rupees. Size extra large.",True,True,True,True
+zira,q14,noisy,"Show me linen shirt under twenty two hundred rupees, size extra large.","Show me linen shirt under 2,200 roofies. size extra large.",True,True,True,True
+zira,q15,clean,I'm looking for rice cooker under two thousand eight hundred rupees.,I'm looking for rice cooker under 2800 rupees.,True,True,,True
+zira,q15,noisy,I'm looking for rice cooker under two thousand eight hundred rupees.,I'm looking for rice cooker under 2800 rupees.,True,True,,True
+zira,q16,clean,Can you find desk lamp under seven hundred rupees.,Can you find desk lamp under 700 rupees?,True,True,,True
+zira,q16,noisy,Can you find desk lamp under seven hundred rupees.,Can you find just lamp under 700 rupees?,False,True,,False
